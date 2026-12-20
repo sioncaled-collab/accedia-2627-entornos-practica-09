@@ -1,4 +1,4 @@
-# Práctica 09 · principal
+# Práctica 09
 
 ## Qué es
 Programa Java que muestra un saludo.
